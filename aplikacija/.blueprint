@@ -1,0 +1,53 @@
+created:
+    - app/Http/Controllers/KlubController.php
+    - app/Http/Controllers/IgracController.php
+    - app/Http/Controllers/NalogController.php
+    - app/Http/Controllers/IzvestajController.php
+    - database/factories/KlubFactory.php
+    - database/factories/IgracFactory.php
+    - database/factories/NalogFactory.php
+    - database/factories/IzvestajFactory.php
+    - database/migrations/2026_12_09_164000_create_klubovi_table.php
+    - database/migrations/2026_12_09_164001_create_igraci_table.php
+    - database/migrations/2026_12_09_164002_create_nalozi_table.php
+    - database/migrations/2026_12_09_164003_create_izvestaji_table.php
+    - app/Models/Klub.php
+    - app/Models/Igrac.php
+    - app/Models/Nalog.php
+    - app/Models/Izvestaj.php
+    - tests/Feature/Http/Controllers/KlubControllerTest.php
+    - tests/Feature/Http/Controllers/IgracControllerTest.php
+    - tests/Feature/Http/Controllers/NalogControllerTest.php
+    - tests/Feature/Http/Controllers/IzvestajControllerTest.php
+    - app/Http/Requests/KlubStoreRequest.php
+    - app/Http/Requests/KlubUpdateRequest.php
+    - app/Http/Requests/IgracStoreRequest.php
+    - app/Http/Requests/IgracUpdateRequest.php
+    - app/Http/Requests/NalogStoreRequest.php
+    - app/Http/Requests/NalogUpdateRequest.php
+    - app/Http/Requests/IzvestajStoreRequest.php
+    - app/Http/Requests/IzvestajUpdateRequest.php
+    - resources/views/klub/index.blade.php
+    - resources/views/klub/create.blade.php
+    - resources/views/klub/show.blade.php
+    - resources/views/klub/edit.blade.php
+    - resources/views/igrac/index.blade.php
+    - resources/views/igrac/create.blade.php
+    - resources/views/igrac/show.blade.php
+    - resources/views/igrac/edit.blade.php
+    - resources/views/nalog/index.blade.php
+    - resources/views/nalog/create.blade.php
+    - resources/views/nalog/show.blade.php
+    - resources/views/nalog/edit.blade.php
+    - resources/views/izvestaj/index.blade.php
+    - resources/views/izvestaj/create.blade.php
+    - resources/views/izvestaj/show.blade.php
+    - resources/views/izvestaj/edit.blade.php
+updated:
+    - routes/web.php
+models:
+    User: { name: string, email: string, email_verified_at: 'datetime nullable', password: string, remember_token: 'string nullable' }
+    Klub: { meta: { table: klubovi }, naziv: 'string:120', grad: 'string:80', drzava: 'string:80', relationships: { hasMany: Igrac } }
+    Igrac: { meta: { table: igraci }, ime: 'string:80', prezime: 'string:80', pozicija: 'string:20', datum_rodjenja: date, status: 'string:40', razlog_statusa: 'string nullable', datum_statusa: 'date nullable', relationships: { belongsTo: Klub, hasMany: Nalog } }
+    Nalog: { meta: { table: nalozi }, tip: 'string:20', rok: date, stanje: 'string:20', relationships: { belongsTo: 'Igrac, User:skaut', hasOne: Izvestaj } }
+    Izvestaj: { meta: { table: izvestaji }, nalog_id: 'id:Nalog unique', stanje: 'string:20', protivnik: 'string:120 nullable', datum_utakmice: 'date nullable', takmicenje: 'string:120 nullable', utisak: 'text nullable', snimak: 'string nullable', tehnika: 'unsignedInteger nullable', taktika: 'unsignedInteger nullable', fizika: 'unsignedInteger nullable', karakter: 'unsignedInteger nullable', prednosti: 'text nullable', mane: 'text nullable', preporuka: 'string:40 nullable', datum_predaje: 'datetime nullable', relationships: { belongsTo: Nalog } }

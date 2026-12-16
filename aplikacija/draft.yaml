@@ -1,0 +1,67 @@
+models:
+  Klub:
+    meta:
+      table: klubovi
+    naziv: string:120
+    grad: string:80
+    drzava: string:80
+    relationships:
+      hasMany: Igrac
+
+  Igrac:
+    meta:
+      table: igraci
+    ime: string:80
+    prezime: string:80
+    pozicija: string:20
+    datum_rodjenja: date
+    status: string:40
+    razlog_statusa: string nullable
+    datum_statusa: date nullable
+    relationships:
+      belongsTo: Klub
+      hasMany: Nalog
+
+  Nalog:
+    meta:
+      table: nalozi
+    tip: string:20
+    rok: date
+    stanje: string:20
+    relationships:
+      belongsTo: Igrac, User:skaut
+      hasOne: Izvestaj
+
+  Izvestaj:
+    meta:
+      table: izvestaji
+    nalog_id: id:Nalog unique
+    stanje: string:20
+    protivnik: string:120 nullable
+    datum_utakmice: date nullable
+    takmicenje: string:120 nullable
+    utisak: text nullable
+    snimak: string nullable
+    tehnika: unsignedInteger nullable
+    taktika: unsignedInteger nullable
+    fizika: unsignedInteger nullable
+    karakter: unsignedInteger nullable
+    prednosti: text nullable
+    mane: text nullable
+    preporuka: string:40 nullable
+    datum_predaje: datetime nullable
+    relationships:
+      belongsTo: Nalog
+
+controllers:
+  Klub:
+    resource
+
+  Igrac:
+    resource
+
+  Nalog:
+    resource
+
+  Izvestaj:
+    resource
