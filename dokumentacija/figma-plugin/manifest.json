@@ -1,0 +1,7 @@
+{
+  "name": "Skauting scenario",
+  "id": "skauting-scenario",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="05-er" name="05-er">
+    <mxGraphModel dx="1120" dy="700" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Klub&lt;br&gt;naziv&lt;br&gt;grad&lt;br&gt;država" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="40" y="70" width="190" height="120" as="geometry"/></mxCell>
+<mxCell id="3" value="Igrač&lt;br&gt;ime&lt;br&gt;prezime&lt;br&gt;pozicija&lt;br&gt;datum rođenja&lt;br&gt;status&lt;br&gt;razlog statusa&lt;br&gt;datum statusa" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="400" y="30" width="210" height="230" as="geometry"/></mxCell>
+<mxCell id="4" value="Nalog&lt;br&gt;tip&lt;br&gt;rok&lt;br&gt;stanje" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="800" y="50" width="190" height="130" as="geometry"/></mxCell>
+<mxCell id="5" value="Izveštaj&lt;br&gt;stanje&lt;br&gt;posmatranje&lt;br&gt;ocene&lt;br&gt;preporuka" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="780" y="360" width="210" height="150" as="geometry"/></mxCell>
+<mxCell id="6" value="Korisnik&lt;br&gt;ime&lt;br&gt;email&lt;br&gt;lozinka&lt;br&gt;uloga" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="40" y="400" width="200" height="150" as="geometry"/></mxCell>
+<mxCell id="7" value="1    igra u    N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.4;entryX=0;entryY=0.35;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="8" value="1    nalog za    N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.4;entryX=0;entryY=0.5;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="9" value="1    ima    0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="10" value="1    dodeljen skaut    N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;entryX=0.5;entryY=1;" edge="1" parent="1" source="6" target="4"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="700" y="452"/><mxPoint x="700" y="200"/><mxPoint x="895" y="200"/></Array></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
