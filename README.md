@@ -19,7 +19,7 @@ Student: Mihailo Đurđević, IT 6/2024. Predmet: Uvod u softversko inženjerstv
 ## Pokretanje lokalno
 
 ```bash
-git clone <url-repozitorijuma>
+git clone https://github.com/mdjurdjevic624it/usi-skauting.git
 cd USI-Projekat/aplikacija
 composer install
 copy .env.example .env
