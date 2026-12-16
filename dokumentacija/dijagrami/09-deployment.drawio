@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="09-deployment" name="09-deployment">
+    <mxGraphModel dx="1100" dy="720" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1020" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Računar korisnika" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;verticalAlign=top;align=center;spacingTop=8;fontSize=14;fontStyle=1;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="220" height="200" as="geometry"/></mxCell>
+        <mxCell id="3" value="Web pregledač" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=13;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="70" y="90" width="160" height="50" as="geometry"/></mxCell>
+        <mxCell id="4" value="Docker Desktop&#xa;(host)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;verticalAlign=top;align=center;spacingTop=8;fontSize=14;fontStyle=1;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="320" y="40" width="640" height="620" as="geometry"/></mxCell>
+        <mxCell id="5" value="Docker mreža: sail" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;verticalAlign=top;align=center;spacingTop=8;fontSize=13;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="360" y="100" width="560" height="520" as="geometry"/></mxCell>
+        <mxCell id="6" value="Kontejner&#xa;laravel.test&#xa;(Sail 8.6)&#xa;Nginx + PHP + Laravel" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;align=center;" vertex="1" parent="1"><mxGeometry x="400" y="160" width="200" height="110" as="geometry"/></mxCell>
+        <mxCell id="7" value="Kontejner&#xa;mysql:8.4&#xa;baza podataka" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;align=center;" vertex="1" parent="1"><mxGeometry x="680" y="160" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="8" value="Kontejner&#xa;mailpit&#xa;(SMTP / UI)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;align=center;" vertex="1" parent="1"><mxGeometry x="680" y="320" width="180" height="90" as="geometry"/></mxCell>
+        <mxCell id="9" value="Volume&#xa;sail-mysql" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#ffffff;strokeColor=#000000;fontSize=12;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="690" y="450" width="160" height="70" as="geometry"/></mxCell>
+        <mxCell id="10" value="Bind mount&#xa;aplikacija/ → /var/www/html" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="390" y="320" width="220" height="60" as="geometry"/></mxCell>
+        <mxCell id="11" value="HTTP :80&#xa;(APP_PORT)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="3" target="6"><mxGeometry relative="1" as="geometry"><mxPoint x="280" y="115" as="sourcePoint"/><mxPoint x="400" y="200" as="targetPoint"/><Array as="points"><mxPoint x="300" y="115"/><mxPoint x="300" y="200"/></Array></mxGeometry></mxCell>
+        <mxCell id="12" value="MySQL&#xa;:3306" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="6" target="7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="13" value="SMTP&#xa;:1025" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="6" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="7" target="9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;dashed=1;fontSize=11;fontFamily=Arial;fontColor=#000000;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="6" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="16" value="Port mapiranje:&#xa;8025 → Mailpit UI" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;fontFamily=Arial;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="400" y="420" width="200" height="50" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
