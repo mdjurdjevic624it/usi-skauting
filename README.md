@@ -15,7 +15,7 @@ Licenca: [MIT](LICENSE).
 
 ### Opcija A — Laravel Sail (preporučeno za specifikaciju)
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (na Windows-u obično treba **WSL2**: `wsl --install`, restart, pa prvo pokretanje Docker Desktop-a dok se engine ne podigne)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (na Windows-u: **WSL2** — `wsl --install`, restart; Docker Desktop Settings → Resources → WSL Integration → uključi **Ubuntu**, da `vendor\bin\sail` radi iz bash-a)
 - Git
 - Composer i Node.js na hostu su korisni za prvo `composer install` i `npm run build` pre podizanja kontejnera (može i iz Sail shell-a)
 
@@ -47,18 +47,28 @@ vendor\bin\sail up -d
 vendor\bin\sail artisan migrate:fresh --seed
 ```
 
+Na Windows-u, ako `sail` javi da Docker nije pokrenut u WSL-u, a `docker` u PowerShell-u radi, koristi isti `compose.yaml` direktno:
+
+```powershell
+$env:WWWUSER=1000; $env:WWWGROUP=1000
+docker compose up -d
+docker compose exec laravel.test php artisan migrate:fresh --seed
+```
+
 Aplikacija: **http://localhost** (podrazumevani `APP_PORT=80` iz `.env.example`).
 
 Zaustavljanje:
 
 ```bash
 vendor\bin\sail down
+# ili: docker compose down
 ```
 
 Testovi u kontejneru:
 
 ```bash
 vendor\bin\sail artisan test
+# ili: docker compose exec laravel.test php artisan test
 ```
 
 Mailpit (hvatanje mejla u razvoju): http://localhost:8025.
