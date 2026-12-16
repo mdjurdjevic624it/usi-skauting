@@ -15,7 +15,7 @@ Licenca: [MIT](LICENSE).
 
 ### Opcija A — Laravel Sail (preporučeno za specifikaciju)
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (WSL2 backend na Windows-u)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (na Windows-u obično treba **WSL2**: `wsl --install`, restart, pa prvo pokretanje Docker Desktop-a dok se engine ne podigne)
 - Git
 - Composer i Node.js na hostu su korisni za prvo `composer install` i `npm run build` pre podizanja kontejnera (može i iz Sail shell-a)
 
