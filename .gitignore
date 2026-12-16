@@ -1,0 +1,39 @@
+# Materijali sa kursa, ne ulaze u projekat
+01-*/
+02-*/
+03-*/
+04-*/
+05-*/
+06-*/
+07-*/
+26 */
+Materijali sa predavanja/
+Projekat.docx
+Uvod u softversko inzenjerstvo.pptx
+
+# Lokalni generator dokumentacije
+dokumentacija/_build_doc.py
+dokumentacija/_projekat.zip
+
+# Laravel / OS
+aplikacija/vendor/
+aplikacija/node_modules/
+aplikacija/.env
+aplikacija/.env.backup
+aplikacija/.env.production
+aplikacija/public/hot
+aplikacija/public/storage
+aplikacija/storage/*.key
+aplikacija/storage/pail
+aplikacija/.phpunit.cache
+aplikacija/.phpunit.result.cache
+aplikacija/Homestead.json
+aplikacija/Homestead.yaml
+aplikacija/auth.json
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.codex/
